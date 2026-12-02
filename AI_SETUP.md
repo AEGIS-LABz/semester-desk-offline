@@ -33,7 +33,7 @@ Check the official [Gemini pricing/free-tier table](https://ai.google.dev/gemini
 
 Deploy `server/` to an HTTPS Node 22.13+ service. Use install `npm ci`, start `npm start`, health `/api/health`, and configure provider keys in the host's private environment. The optional `render.yaml` is a starting point, not an already provisioned service or a guarantee of free hosting.
 
-Set `ALLOWED_ORIGINS` to `https://playxgaming.github.io,https://localhost` for the website/Android, plus only needed development origins. Set host binding and proxy hops for your host.
+Set `ALLOWED_ORIGINS` to `https://aegis-labz.github.io,https://localhost` for the website/Android, plus only needed development origins. Set host binding and proxy hops for your host.
 
 For a single device, open **Settings → AI connection**, enter the backend's HTTPS origin without `/api`, and choose **Save & test connection**. This stores a public URL, not a key.
 

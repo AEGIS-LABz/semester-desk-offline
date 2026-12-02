@@ -14,6 +14,6 @@ These notices apply only to rights held in the original work. React, TypeScript,
 
 ## Requests and reports
 
-Use [repository Issues](https://github.com/playxgaming/semester-desk-offline/issues) to request permission or report suspected misuse. Describe the material, intended use or copied portion, and relevant public links. Keep private student information and credentials out of public reports. Permission is granted only by an explicit written response from the relevant rights holder; silence is not approval.
+Use [repository Issues](https://github.com/AEGIS-LABz/semester-desk-offline/issues) to request permission or report suspected misuse. Describe the material, intended use or copied portion, and relevant public links. Keep private student information and credentials out of public reports. Permission is granted only by an explicit written response from the relevant rights holder; silence is not approval.
 
 Public GitHub hosting allows viewing and platform forks under GitHub's terms. A licence is a statement of permissions and restrictions, not a technical copying barrier or a guarantee of a competition ruling. See [GitHub's licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).

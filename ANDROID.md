@@ -1,6 +1,6 @@
 # Android installation and builds
 
-[Download the latest signed APK](https://github.com/playxgaming/semester-desk-offline/releases/latest/download/semester-desk.apk) · [Release evidence](https://github.com/playxgaming/semester-desk-offline/releases/latest) · [Full usage guide](docs/USER_GUIDE.md)
+[Download the latest signed APK](https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest/download/semester-desk.apk) · [Release evidence](https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest) · [Full usage guide](docs/USER_GUIDE.md)
 
 ## Install
 

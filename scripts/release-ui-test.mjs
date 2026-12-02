@@ -19,7 +19,7 @@ try {
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false)
   await page.goto(`${base}/#/install`)
   await page.getByText(`v${version}`, { exact: true }).waitFor()
-  assert.equal(await page.getByRole('link', { name: 'Download Android APK' }).getAttribute('href'), 'https://github.com/playxgaming/semester-desk-offline/releases/latest/download/semester-desk.apk')
+  assert.equal(await page.getByRole('link', { name: 'Download Android APK' }).getAttribute('href'), 'https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest/download/semester-desk.apk')
   await page.goto(`${base}/#/settings`)
   await page.getByRole('heading', { name: `Semester Desk v${version}`, exact: true }).waitFor()
   await page.getByRole('link', { name: 'Usage guide', exact: true }).last().click()

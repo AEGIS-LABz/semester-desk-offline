@@ -17,6 +17,6 @@ services:
       - key: GEMINI_MODEL
         value: gemini-flash-latest
       - key: ALLOWED_ORIGINS
-        value: https://playxgaming.github.io,https://localhost,http://localhost:5173,http://localhost:4173
+        value: https://aegis-labz.github.io,https://localhost,http://localhost:5173,http://localhost:4173
       - key: TRUST_PROXY_HOPS
         value: '1'

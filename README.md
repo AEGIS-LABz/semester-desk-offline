@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/images/zenith-banner.svg" alt="Semester Desk — your semester, under control. Created by Sarvesh Sehra." width="100%"></p>
 
-<p align="center"><a href="https://playxgaming.github.io/semester-desk-offline/"><strong>Launch web app ↗</strong></a> · <a href="https://github.com/playxgaming/semester-desk-offline/releases/latest/download/semester-desk.apk"><strong>Get Android APK ↗</strong></a> · <a href="docs/USER_GUIDE.md"><strong>Field manual</strong></a> · <a href="LICENSE"><strong>Usage &amp; permissions</strong></a></p>
+<p align="center"><a href="https://aegis-labz.github.io/semester-desk-offline/"><strong>Launch web app ↗</strong></a> · <a href="https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest/download/semester-desk.apk"><strong>Get Android APK ↗</strong></a> · <a href="docs/USER_GUIDE.md"><strong>Field manual</strong></a> · <a href="LICENSE"><strong>Usage &amp; permissions</strong></a></p>
 
-<p align="center"><a href="https://github.com/playxgaming/semester-desk-offline/actions/workflows/release.yml"><img alt="Release verification" src="https://github.com/playxgaming/semester-desk-offline/actions/workflows/release.yml/badge.svg"></a> <img alt="Version 3.0.2" src="https://img.shields.io/badge/version-3.0.2-27654b"> <img alt="Offline first" src="https://img.shields.io/badge/offline-first-3e785d"> <img alt="Web and Android" src="https://img.shields.io/badge/web_%2B-Android-4b70a1"> <img alt="No account required" src="https://img.shields.io/badge/account-not_required-80612b"></p>
+<p align="center"><a href="https://github.com/AEGIS-LABz/semester-desk-offline/actions/workflows/release.yml"><img alt="Release verification" src="https://github.com/AEGIS-LABz/semester-desk-offline/actions/workflows/release.yml/badge.svg"></a> <img alt="Version 3.0.2" src="https://img.shields.io/badge/version-3.0.2-27654b"> <img alt="Offline first" src="https://img.shields.io/badge/offline-first-3e785d"> <img alt="Web and Android" src="https://img.shields.io/badge/web_%2B-Android-4b70a1"> <img alt="No account required" src="https://img.shields.io/badge/account-not_required-80612b"></p>
 
 **One local workspace for classes, notes, revision, planning and student life.** Semester Desk is an offline-first React PWA and signed Android sideload app. Your study data and files live on your device. No account, remote database or background sync is required.
 
@@ -45,7 +45,7 @@ Screenshots show a disposable demo profile, not real student records or live AI 
 
 <table>
 <tr><th>Repository</th><th>Web app</th><th>Android APK</th></tr>
-<tr><td align="center"><a href="https://github.com/playxgaming/semester-desk-offline"><img src="docs/images/qr/repository.png" width="170" alt="QR: GitHub repository"></a></td><td align="center"><a href="https://playxgaming.github.io/semester-desk-offline/"><img src="docs/images/qr/website.png" width="170" alt="QR: open the website"></a></td><td align="center"><a href="https://github.com/playxgaming/semester-desk-offline/releases/latest/download/semester-desk.apk"><img src="docs/images/qr/android.png" width="170" alt="QR: download the latest signed APK"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/AEGIS-LABz/semester-desk-offline"><img src="docs/images/qr/repository.png" width="170" alt="QR: GitHub repository"></a></td><td align="center"><a href="https://aegis-labz.github.io/semester-desk-offline/"><img src="docs/images/qr/website.png" width="170" alt="QR: open the website"></a></td><td align="center"><a href="https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest/download/semester-desk.apk"><img src="docs/images/qr/android.png" width="170" alt="QR: download the latest signed APK"></a></td></tr>
 <tr><td align="center">Source + usage guide</td><td align="center">Open in your browser</td><td align="center">Latest signed download</td></tr>
 </table>
 
@@ -64,7 +64,7 @@ Screenshots show a disposable demo profile, not real student records or live AI 
 
 ## Start using it
 
-1. **[Open the website](https://playxgaming.github.io/semester-desk-offline/)** or **[download the Android APK](https://github.com/playxgaming/semester-desk-offline/releases/latest/download/semester-desk.apk)**.
+1. **[Open the website](https://aegis-labz.github.io/semester-desk-offline/)** or **[download the Android APK](https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest/download/semester-desk.apk)**.
 2. Complete setup or explore the demo. Use **Settings → Reset and start empty** when ready for your own records; export anything you want to retain first.
 3. Add courses, check your imported timetable/syllabus, then add upcoming deadlines.
 4. Preview and save a Planner schedule. Turn notes into reviewed cards and Coach quizzes.
@@ -72,7 +72,7 @@ Screenshots show a disposable demo profile, not real student records or live AI 
 
 Let the website cache its assets once; **Install app** shows readiness. The APK bundles offline assets. Install the PWA from Chrome/Edge, or Safari → Share → Add to Home Screen on iPhone/iPad. On phones, **More** reveals all tools.
 
-> **Moving from the old site or APK?** Export a complete JSON backup first. The old and new GitHub Pages sites share an origin and database name, so this site can retain and upgrade those existing records; use the latest build after upgrading. Other devices, profiles, local ports and Android need backup/import to transfer data. Replacing an old debug-signed APK may require reinstalling, which deletes app data. [Migration and installation →](ANDROID.md)
+> **Moving after the GitHub username change?** The website now uses `https://aegis-labz.github.io/semester-desk-offline/`. Browser data stays with the previous website origin and does not move automatically. If you can still open the old app in its original browser profile or installed PWA, export a complete JSON backup there, then import it on the new site and check your notes, files and schedules. Keep the original data until verified. Android, other devices and profiles also need backup/import to transfer data. Replacing an old debug-signed APK may require reinstalling, which deletes app data. [Migration and installation →](ANDROID.md)
 
 ## Run locally
 

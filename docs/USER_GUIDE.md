@@ -1,6 +1,6 @@
 # Your complete Semester Desk guide
 
-[Open the app](https://playxgaming.github.io/semester-desk-offline/) · [Download Android](https://github.com/playxgaming/semester-desk-offline/releases/latest) · [Back to the README](../README.md)
+[Open the app](https://aegis-labz.github.io/semester-desk-offline/) · [Download Android](https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest) · [Back to the README](../README.md)
 
 Semester Desk keeps a semester's study, career and daily-life records on your device. The website and Android app share the same tools, but each installation has its own local data. No account or database service is needed. Optional AI is a separate connection.
 
@@ -144,7 +144,7 @@ On Android, exports open the system save-file picker. Choose a location and comp
 
 To migrate: export from the source; open the destination; choose Import; inspect counts/conflicts; choose **Keep matching device records** or explicitly **Replace matching records**; confirm; check restored notes, files and schedules. Cancel makes no changes. A record edited after preview requires a fresh preview. Keep the old copy until verified.
 
-Clearing site data, uninstalling an APK or resetting the app deletes its local database. Website, Android, development ports and the Windows connector have separate storage. However, the old and new GitHub Pages repository paths both use `https://playxgaming.github.io` and the same database name: within the same browser profile they share records and an additive database upgrade. Back up before the first new-site visit and use the latest build after upgrading; avoid editing shared records with the older app. A different browser profile is needed for an independent pilot. Other devices/origins require complete backup/import to transfer data.
+Clearing site data, uninstalling an APK or resetting the app deletes its local database. Website, Android, development ports and the Windows connector have separate storage. The GitHub username change moved the website to `https://aegis-labz.github.io`, a different origin from the previous site. Browser records do not move automatically. If the old app is still accessible in its original browser profile or installed PWA, export a complete JSON backup there, import it on the new site and verify restored notes, files and schedules before removing anything. Repository paths on the same current origin can still share database `semester-desk`; avoid editing upgraded records with an older app. Use a separate browser profile for an independent pilot. Other devices/origins require complete backup/import to transfer data.
 
 ## Install, update and reminders
 

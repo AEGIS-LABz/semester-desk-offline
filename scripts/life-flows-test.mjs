@@ -349,7 +349,7 @@ try {
     await navigate('install')
     await page.getByRole('button', { name: 'How to install', exact: true }).click()
     await page.getByRole('heading', { name: 'On your phone' }).waitFor()
-    assert.equal(await page.getByRole('link', { name: 'Downloads & release notes' }).getAttribute('href'), 'https://github.com/playxgaming/semester-desk-offline/releases/latest')
+    assert.equal(await page.getByRole('link', { name: 'Downloads & release notes' }).getAttribute('href'), 'https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest')
     await page.evaluate(() => {
       const event = new Event('beforeinstallprompt', { cancelable: true })
       event.prompt = async () => { window.__installPrompt = true }

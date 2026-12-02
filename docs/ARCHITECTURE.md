@@ -17,7 +17,7 @@ flowchart TD
 
 Database v6 contains 32 entity tables plus local blobs. Typed mutations stamp timestamps and announce changes after transaction completion. Soft deletes enable recovery. Related changes—imports, plan replacement, application stages/snapshots and quiz revision sessions—commit atomically.
 
-Browser storage is origin-scoped, not path-scoped. Both GitHub Pages repository paths on `https://playxgaming.github.io` use database `semester-desk` and share data/preferences within one browser profile. The v2-to-v6 migration is additive, but users should back up before upgrading and avoid using an older build against the upgraded database. Separate browser profiles or origins isolate pilots; local connector/dev ports and Android are separate installations.
+Browser storage is origin-scoped, not path-scoped. GitHub Pages repository paths on `https://aegis-labz.github.io` that use database `semester-desk` share data/preferences within one browser profile. The account rename changed the website origin; storage from the previous origin is separate and requires a complete backup/import to migrate. The v2-to-v6 migration is additive, but users should back up before upgrading and avoid using an older build against the upgraded database. Separate browser profiles or origins isolate pilots; local connector/dev ports and Android are separate installations.
 
 Note drafts are separate from published history. Generated notes preserve source excerpts/provider/model and structurally checked quotations. Quality reviews retain exact content/context; changes invalidate the current verdict while preserving prior snapshots.
 

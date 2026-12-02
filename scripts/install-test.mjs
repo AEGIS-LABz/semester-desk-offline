@@ -23,6 +23,6 @@ try {
   assert.equal(await page.evaluate(() => window.__installPrompted), true)
   await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
   await page.getByRole('button', { name: 'Installed on this device' }).waitFor()
-  assert.equal(await page.getByRole('link', { name: /Downloads & release notes/ }).getAttribute('href'), 'https://github.com/playxgaming/semester-desk-offline/releases/latest')
+  assert.equal(await page.getByRole('link', { name: /Downloads & release notes/ }).getAttribute('href'), 'https://github.com/AEGIS-LABz/semester-desk-offline/releases/latest')
   console.log('PASS install route is reachable on mobile; prompt capture, accepted state, installed state, and release link work')
 } finally { await browser.close() }
