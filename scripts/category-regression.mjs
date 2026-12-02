@@ -341,8 +341,10 @@ await step('Focus: start/pause/resume, interruption, refresh recovery, reset; ex
   assert.match(await page.getByRole('button', { name: /^Interrupted/ }).innerText(), /\(0\)/)
   await page.evaluate(() => localStorage.setItem('semester-desk:focus-run', JSON.stringify({ endsAt: Date.now() - 1000, phase: 'work', work: 25, brk: 5, courseId: '', taskId: '', interruptions: 2, started: new Date(Date.now() - 25 * 60000).toISOString() })))
   await page.reload({ waitUntil: 'networkidle' })
-  await waitRow('focus_sessions', (row) => row.minutes === 25 && row.interruptions === 2)
-  assert.match(await page.locator('main').innerText(), /25m/)
+  const completed = await waitRow('focus_sessions', (row) => row.minutes === 25 && row.interruptions === 2)
+  const expectedToday = await page.evaluate((started) => new Date(started).toDateString() === new Date().toDateString() ? '25m' : '0m', completed.started)
+  await page.getByText(expectedToday, { exact: true }).first().waitFor()
+  assert.ok((await page.locator('main').innerText()).includes(expectedToday))
   await button('Reset').click()
 })
 
@@ -390,3 +392,4 @@ console.log(`${results.filter((result) => result.startsWith('PASS')).length}/${r
 console.log(errors.length ? `PAGE ERRORS: ${[...new Set(errors)].join(' | ')}` : 'No page errors')
 await browser.close()
 if (results.some((result) => result.startsWith('FAIL')) || errors.length) process.exitCode = 1
+
