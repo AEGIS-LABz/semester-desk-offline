@@ -55,8 +55,10 @@ await setup.waitFor({ state: 'hidden' })
 await page.evaluate(async () => {
   const { db } = await import('/src/db/db.ts')
   const { saveProfile } = await import('/src/db/mutate.ts')
+  const { addDays, dayKey } = await import('/src/lib/date.ts')
   await Promise.all(db.tables.filter((table) => table.name !== 'profiles').map((table) => table.clear()))
-  await saveProfile({ onboarded: true, name: 'Audit Student', current_semester: 'Semester 1' })
+  // Keep the attendance fixture inside its term regardless of the run date.
+  await saveProfile({ onboarded: true, name: 'Audit Student', current_semester: 'Semester 1', term_start: dayKey(addDays(new Date(), -30)), term_end: dayKey(addDays(new Date(), 60)) })
   localStorage.setItem('semester-desk:seeded', '1')
 })
 await go('courses')
@@ -111,7 +113,7 @@ await step('Resource bank: Add files chooser, image preview, open icon, delete a
 await step('Timetable: reject inverted time; add/edit slot; duplicate-safe holiday affects Today', async () => {
   await go('timetable')
   await button('Add slot').click()
-  await dialog().getByLabel('Day').selectOption(String(new Date().getDay()))
+  await dialog().getByLabel('Day').selectOption(await page.evaluate(() => String(new Date().getDay())))
   await dialog().getByLabel('Start', { exact: true }).fill('10:00')
   await dialog().getByLabel('End', { exact: true }).fill('09:00')
   await button('Save slot').click()
